@@ -1,0 +1,7 @@
+# Ne jamais publier de secrets
+.env
+*.key
+key.txt
+*.pem
+*.crt
+wazuh-install-files.tar
